@@ -1545,6 +1545,47 @@ body {
     gap: 8px;
 }
 
+/* Адаптация карточки проекта для телефона */
+@media (max-width: 620px) {
+  .project-card {
+    display: grid;
+    grid-template-columns: 1fr;
+    height: auto;
+  }
+
+  .project-visual {
+    width: 100%;
+    height: 230px;
+    min-height: 0;
+  }
+
+  .project-visual img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  .project-info {
+    grid-column: 1;
+    grid-row: 2;
+    padding: 28px 22px 30px;
+  }
+
+  .project-info h3 {
+    font-size: 27px;
+  }
+
+  .project-info p {
+    font-size: 12px;
+  }
+
+  .project-tech {
+    margin-top: 0;
+  }
+}
+
 .contact-proj {
   margin-top: 12px;
 }
