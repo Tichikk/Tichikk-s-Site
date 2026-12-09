@@ -73,7 +73,7 @@ body {
 .top-cta {
   border: 1px solid var(--ink);
   padding: 11px 15px;
-  border-radius:3px;
+  border-radius: 12px;
 }
 
 .top-cta span {
@@ -180,6 +180,7 @@ body {
 .button-dark {
   background: var(--ink);
   color:var(--white);
+  border-radius: 12px;
 }
 
 .button-dark span {
@@ -341,6 +342,7 @@ body {
   padding-bottom: 85px;
   border-top: 0;
   border-bottom: 0;
+  margin-bottom: -50px;
 }
 
 .section-label {
@@ -494,17 +496,20 @@ body {
 .project-card {
   display: grid;
   grid-template-columns: 1.1fr .9fr;
-  background: #e8e4da;
-  min-height:330px;
+  height: 360px;
+  min-height: 0;
+  border-radius: 12px;
+  overflow: hidden;
 }
 
 .project-visual {
   position: relative;
-  min-height: 330px;
+  min-height: 100px;
   background: var(--lime);
   overflow: hidden;
   display: grid;
   place-items:center;
+  overflow: hidden;
 }
 
 .visual-grid {
@@ -607,6 +612,10 @@ body {
   flex-direction: column;
   align-items: flex-start;
   justify-content:center;
+  transform: none;
+  grid-column: 2;
+  grid-row: 1;
+  min-width: 0;
 }
 
 .project-status {
@@ -638,9 +647,10 @@ body {
   color: white;
   padding: 30px 42px 38px;
   margin-bottom: 65px;
-  margin-top: 80px;
+  margin-top: 0px;
   position: relative;
   overflow:hidden;
+  border-radius: 12px;
 }
 
 .contact-section:after {
@@ -880,10 +890,12 @@ body {
   
   .stack-item:nth-child(odd) {
     margin-right:0;
+    border-right: 0px;
   }
   .stack-item:nth-child(even) {
     padding-left: 0;
     border-left:0;
+    border-right: 0px;
   }
   .stack-item {
     min-height:82px;
@@ -1160,6 +1172,7 @@ body {
   font-weight:  800;
   line-height:  1.4;
   transition:  background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+  border-radius: 12px;
 }
 
 
@@ -1291,6 +1304,10 @@ body {
     border-bottom: 1px solid rgba(255,255,255,0.12);
   }
 
+  .stack-item:last-child {
+    border-right: 0px;
+  }
+
   .stack-item h3 {
     margin: 0;
   }
@@ -1322,6 +1339,7 @@ body {
   border-top: 2px solid currentColor;
   border-right: 2px solid currentColor;
   flex-shrink: 0;
+  border-radius: 0px;
 }
 
 .arrow-up {
@@ -1507,4 +1525,30 @@ body {
 .stack-item:last-child {
   border-right: 1px solid var(--line);
   margin-right: -1px;
+}
+
+.project-visual img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: left;
+    margin-bottom: 0px;
+    margin-left: 0px;
+    overflow: hidden;
+}
+
+.project-tech {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top: -18px;
+    gap: 8px;
+}
+
+.contact-proj {
+  margin-top: 12px;
+}
+
+span {
+  border-radius: 12px;
 }
