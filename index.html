@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Портфолио Тимофея — начинающего Full-Stack разработчика.">
+  <title>Tichikk — портфолио разработчика</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page-noise" aria-hidden="true"></div>
+  <header class="topbar wrap">
+    <a class="brand" href="#home" aria-label="На главную">T<span>.</span></a>
+    <nav class="nav" id="nav">
+      <a href="#about">Обо мне</a>
+      <a href="#stack">Технологии</a>
+      <a href="#projects">Проекты</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <a class="top-cta" href="#contacts">Связаться <span class="css-arrow arrow-up"></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню" aria-expanded="false"><i></i><i></i><i></i></button>
+  </header>
+
+  <main>
+    <section class="hero wrap" id="home">
+      <div class="hero-copy">
+        <p class="hero-kicker">Привет, я Тимофей —</p>
+        <h1>создаю<br><span class="outline-word">цифровые</span><br><span class="blue-word">решения<span class="period">.</span></span></h1>
+        <p class="hero-text">Студент направления «Информационные системы и технологии искусственного интеллекта». Развиваюсь в Full-Stack разработке и создаю инструменты, которые помогают бизнесу работать эффективнее.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#projects">Мои проекты <span class="css-arrow arrow-down"></span></a>
+          <a class="button about-button" href="#about">Больше обо мне</a>
+        </div>
+      </div>
+      <aside class="identity-card code-card" aria-label="Окно редактора кода с информацией обо мне">
+        <div class="code-window-bar">
+          <div class="code-window-dots"><i></i><i></i><i></i></div>
+          <span class="code-window-title">developer.js</span>
+          <span class="code-window-mark"></span>
+        </div>
+        <div class="code-editor">
+          <div class="code-gutter" aria-hidden="true">
+            <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span>
+            <span>6</span><span>7</span><span>8</span><span>9</span><span>10</span>
+            <span>11</span><span>12</span><span>13</span><span>14</span><span>15</span>
+          </div>
+          <div class="code-content">
+            <div><span class="code-purple">const</span> <span class="code-blue">developer</span> <span class="code-muted">=</span> <span class="code-yellow">{</span></div>
+            <div class="code-indent"><span class="code-green">name</span><span class="code-muted">:</span> <span class="code-orange">"Тимофей"</span><span class="code-muted">,</span></div>
+            <div class="code-indent"><span class="code-green">nickname</span><span class="code-muted">:</span> <span class="code-orange">"Tichikk"</span><span class="code-muted">,</span></div>
+            <div class="code-indent"><span class="code-green">university</span><span class="code-muted">:</span> <span class="code-orange">"ПетрГУ"</span><span class="code-muted">,</span></div>
+            <div class="code-indent"><span class="code-green">direction</span><span class="code-muted">:</span> <span class="code-orange">"Информационные системы и ИИ"</span><span class="code-muted">,</span></div>
+            <div class="code-indent"><span class="code-green">course</span><span class="code-muted">:</span> <span class="code-orange">"1 курс"</span><span class="code-muted">,</span></div>
+            <div class="code-indent"><span class="code-green">city</span><span class="code-muted">:</span> <span class="code-orange">"Петрозаводск"</span><span class="code-muted">,</span></div>
+            <div class="code-indent"><span class="code-green">focus</span><span class="code-muted">:</span> <span class="code-yellow">[</span></div>
+            <div class="code-indent code-indent-more"><span class="code-orange">"Full-Stack development"</span><span class="code-muted">,</span></div>
+            <div class="code-indent code-indent-more"><span class="code-orange">"Business automation"</span></div>
+            <div class="code-indent"><span class="code-yellow">]</span><span class="code-muted">,</span></div>
+            <div class="code-indent"><span class="code-green">status</span><span class="code-muted">:</span> <span class="code-orange">"learning & building"</span></div>
+            <div><span class="code-yellow">}</span><span class="code-muted">;</span></div>
+            <div class="code-empty"></div>
+          </div>
+        </div>
+        <div class="code-window-footer"><span><i></i> JavaScript</span><span>UTF-8 LF</span><span>Ln 15, Col 1</span></div>
+      </aside>
+    </section>
+
+    <section class="section about-section wrap" id="about">
+      <div class="section-label"><span>01 / ABOUT</span><span class="label-line"></span></div>
+      <div class="about-grid">
+        <h2>Интересуюсь<br>не только кодом<span>.</span></h2>
+        <div class="about-content">
+          <p class="about-lead">Мне интересно превращать сложные задачи в понятные и удобные цифровые продукты.</p>
+          <p>Я учусь на первом курсе Петрозаводского государственного университета по направлению «Информационные системы и технологии искусственного интеллекта». Изучаю программирование и развиваюсь в Full-Stack разработке: хочу создавать интерфейсы, серверную логику и полноценные системы для решения реальных задач.</p>
+          <p>Особенно интересны автоматизация бизнес-процессов, учёт производства и корпоративное программное обеспечение. В перспективе хочу запустить собственный B2B SaaS-продукт.</p>
+          <div class="about-tags"><span>WEB DEVELOPMENT</span><span>BUSINESS AUTOMATION</span><span>B2B SAAS</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section stack-section wrap" id="stack">
+      <div class="section-label"><span>02 / TOOLKIT</span><span class="label-line"></span></div>
+      <div class="section-heading">
+        <h2>Мой <span>инструментарий</span></h2>
+        <p>Технологии, с которыми знакомлюсь<br>и продолжаю работать.</p>
+      </div>
+      <div class="stack-grid">
+        <article class="stack-item"><span class="stack-num">01</span><div><h3>Python</h3><p>Изучаю</p></div><span class="css-arrow arrow-up"></span></article>
+        <article class="stack-item"><span class="stack-num">02</span><div><h3>JavaScript</h3><p>Изучаю</p></div><span class="css-arrow arrow-up"></span></article>
+        <article class="stack-item"><span class="stack-num">03</span><div><h3>Java</h3><p>Изучаю</p></div><span class="css-arrow arrow-up"></span></article>
+        <article class="stack-item"><span class="stack-num">04</span><div><h3>C</h3><p>Университетская практика</p></div><span class="css-arrow arrow-up"></span></article>
+        <article class="stack-item"><span class="stack-num">05</span><div><h3>C++</h3><p>Университетская практика</p></div><span class="css-arrow arrow-up"></span></article>
+        <article class="stack-item"><span class="stack-num">06</span><div><h3>HTML / CSS</h3><p>Основы</p></div><span class="css-arrow arrow-up"></span></article>
+        <article class="stack-item"><span class="stack-num">07</span><div><h3>PHP</h3><p>Начальный уровень</p></div><span class="css-arrow arrow-up"></span></article>
+        <article class="stack-item"><span class="stack-num">08</span><div><h3>SQL</h3><p>Изучаю</p></div><span class="css-arrow arrow-up"></span></article>
+        <article class="stack-item"><span class="stack-num">09</span><div><h3>ProstgreSQL</h3><p>Изучаю</p></div><span class="css-arrow arrow-up"></span></article>
+      </div>
+    </section>
+
+    <section class="section projects-section wrap" id="projects">
+      <div class="section-label"><span>03 / SELECTED WORK</span><span class="label-line"></span></div>
+      <div class="section-heading">
+        <h2>От идеи<br>до <span>реализации.</span></h2>
+        <p>Здесь будут появляться<br>мои учебные и личные проекты.</p>
+      </div>
+      <div class="project-card">
+        <div class="project-visual"><div class="visual-grid"></div><div class="visual-window"><div class="window-dots"><i></i><i></i><i></i></div><div class="window-lines"><b></b><b></b><b></b><b></b></div><span>PROJECT_001</span></div><div class="visual-cross"></div></div>
+        <div class="project-info"><span class="project-status">В РАЗРАБОТКЕ / 001</span><h3>Первый проект<br>скоро здесь</h3><p>Добавлю описание задачи, используемые технологии и результат, когда подготовлю проект к публикации.</p><span class="project-type">PERSONAL PROJECT</span></div>
+      </div>
+    </section>
+
+    <section class="contact-section wrap" id="contacts">
+      <div class="contact-top"><span>04 / CONTACT</span><span></span></div>
+      <h2>Есть идея?<br><span>Давай обсудим.</span></h2>
+      <div class="contact-bottom">
+        <p>Открыт к интересным задачам,<br>совместным проектам и общению.</p>
+        <div class="contact-links">
+          <a class="contact-link" href="https://github.com/Tichikk" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a class="contact-link" href="https://t.me/UgaBugha" target="_blank" rel="noopener noreferrer">Telegram</a>
+          <a class="contact-link" href="mailto:">Написать на почту</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer wrap"><a class="brand" href="#home">T<span>.</span></a><p>Сделано с интересом к разработке.</p><span>© 2026 TICHIKK</span></footer>
+</body>
+</html>
