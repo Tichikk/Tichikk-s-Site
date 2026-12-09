@@ -50,7 +50,7 @@ body {
 }
 
 .brand span {
-  color: red;
+  color: var(--blue);
 }
 
 .nav {
