@@ -1522,11 +1522,6 @@ body {
   }
 }
 
-.stack-item:last-child {
-  border-right: 1px solid var(--line);
-  margin-right: -1px;
-}
-
 .project-visual img {
     width: 100%;
     height: 100%;
@@ -1545,7 +1540,6 @@ body {
     gap: 8px;
 }
 
-/* Адаптация карточки проекта для телефона */
 @media (max-width: 620px) {
   .project-card {
     display: grid;
@@ -1610,4 +1604,16 @@ body {
 
 span {
   border-radius: 12px;
+}
+
+.stack-item:last-child {
+  border-right: 1px solid var(--line);
+  margin-right: -1px;
+}
+
+@media (max-width: 620px) {
+  .stack-grid .stack-item:last-child {
+    border-right: none !important;
+    margin-right: 0 !important;
+  }
 }
